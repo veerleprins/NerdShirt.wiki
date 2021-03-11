@@ -27,7 +27,8 @@ When the cookies - and therefore localStorage - are disabled, you as a user imme
 ### Coolblue
 
 Coolblue uses cookies, among other things. For this reason it is impossible to view this site. Every time you try to refuse (or even accept) the cookies, the popup will appear again:
-https://user-images.githubusercontent.com/35265583/110860338-f0c77c80-82bc-11eb-938d-1a0948eddf4f.mov
+<video controls="controls" width="800" height="600" 
+       name="Google - Testing movie" src="https://user-images.githubusercontent.com/35265583/110860338-f0c77c80-82bc-11eb-938d-1a0948eddf4f.mov"></video>
 
 ### Amazon NL
 
