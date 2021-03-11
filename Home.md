@@ -1,1 +1,3 @@
-Welcome to the browser-technologies-2021 wiki!
+# Browser Technologies 2021 - Wiki
+
+This wiki describes two features.
