@@ -42,14 +42,12 @@ First we looked at the most famous and perhaps most visited website: Google. Sin
 #### Browser 1 - Firefox:
 
 After typing in google.nl it is noticeable that not every link is accessible with the tab key. Some elements can be reached with the tab, but many are not. This way you jump from the 'I'm guessing' right to the 'Settings' at the bottom right of the page. As a user, you will therefore not reach the links 'about' to Conditions. Also, only 4 elements can be reached with the tab key:
-<video controls="controls" width="800" height="600" 
-       name="Google - Testing movie" src="https://user-images.githubusercontent.com/35265583/110849153-32e9c180-82af-11eb-8bad-b58993130ab9.mov"></video>
+https://user-images.githubusercontent.com/35265583/110849153-32e9c180-82af-11eb-8bad-b58993130ab9.mov
 
 #### Browser 2 - Brave:
 
 After typing google.nl on Brave, on the other hand, you notice that it is accessible to keyboard users. Every link on the page can be reached with the tab and it is clearly visible when you as a user have focused on a part of the page, except on the search bar. This could have been a bit clearer for the user:
-<video controls="controls" width="800" height="600" 
-       name="Google - Testing movie" src="https://user-images.githubusercontent.com/35265583/110849175-367d4880-82af-11eb-8810-f8f53adf0ae7.mov"></video>
+https://user-images.githubusercontent.com/35265583/110849175-367d4880-82af-11eb-8810-f8f53adf0ae7.mov
 
 ### Kinepolis
 
@@ -58,10 +56,7 @@ Then we looked at the Kinepolis website where I am currently working myself. Som
 #### Browsers - Brave & Firefox
 
 After typing the Kinepolis.nl link in both browsers, the first thing to see is a list of the different locations where you have to make a choice. But if you only depend on the keyboard, you cannot see what you are focused on. The links at the bottom show that you are focused on the element, but this is unclear to the user. In addition, there are so many links that you feel endlessly tabbing:
-
-<video controls="controls" width="800" height="600" 
-       name="Google - Testing movie" src="https://user-images.githubusercontent.com/35265583/110850641-4f3a2e00-82b0-11eb-8443-dd51726dcc6f.mov"></video>
-
+https://user-images.githubusercontent.com/35265583/110850641-4f3a2e00-82b0-11eb-8443-dd51726dcc6f.mov
 <img width="806" alt="Screenshot 2021-03-11 at 21 23 18" src="https://user-images.githubusercontent.com/35265583/110850443-14d09100-82b0-11eb-9f3f-22691cfab28d.png">
 
 ## Resources:
